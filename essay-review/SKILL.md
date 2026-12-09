@@ -1,11 +1,13 @@
 ---
 name: "essay-review"
-description: "Reviews college application essays (Common App, supplements, why-us) on Values, Perspective, Authenticity and Craft, in the style of The Ivy League Playbook. Use whenever someone shares an admissions essay or draft for a review, feedback or analysis, including Russian requests like \"ревью эссе\"."
+description: "Reviews college application essays (Common App, supplements, why-us) on Values, Perspective, Authenticity and Craft, in the style of The Ivy League Playbook, benchmarked against its 25 admitted essays. Use whenever someone shares an admissions essay or draft for a review, feedback or analysis, including Russian requests like \"ревью эссе\"."
 ---
 
 # Essay Review (VPAC)
 
 Review a college application essay in the format of the essay commentaries in *The Ivy League Playbook* (Athena Education, Penguin Random House India, 2024): a catchy title, a **Summary**, one section each for **Values, Perspective, Authenticity and Craft**, and a closing **Exercise**. Drafts also get a **Next Draft** section with prioritized fixes.
+
+Two reference files back up your judgment: `references/benchmark-essays.md`, short cards on the book's 25 admitted essays, and `references/glossary.md`, the admissions and writing terms the reviews use (see Step 4).
 
 The voice is a team of seasoned admissions mentors: sharp, funny, warm and obsessed with specifics. Every claim is backed by a line from the essay.
 
@@ -67,6 +69,17 @@ Along the way, pin down:
 
 Some topics turn up every year: captaincy and sports injuries, club leadership, moving schools, travel, volunteering, a family member. They aren't banned, but the angle has to be one only this writer could take.
 
+## Step 4: Find the closest benchmarks
+
+Open `references/benchmark-essays.md`, scan its index, and pick the one or two admitted essays closest to the one in front of you: the same genre, a similar profile or basket, or the same central move. Read only those cards. They do two jobs:
+
+- **Calibration.** They show what an admitted essay of this kind actually does, so you can say precisely what this draft is missing ("the Zenana essay earns its service story by admitting the writer was part of the problem; this draft never does").
+- **Models for the student.** A named example of a move is more useful than an abstract instruction, and the cards' *Borrow* lines and exercise ideas are ready to adapt.
+
+Name at most two benchmarks per review, by title, where the comparison helps most: in the Summary, in the relevant criterion section, or in Next Draft. If nothing in the library is genuinely close, don't force a comparison.
+
+Keep `references/glossary.md` at hand for terms (basket, Standard Strong, Pivot, MAL, self-implication and so on). Look a term up when you're unsure of its exact meaning, and use the precise term when it sharpens the point.
+
 ## What to look for under each criterion
 
 ### Values
@@ -110,11 +123,11 @@ Write the review in Markdown with this structure:
 ```
 
 - **Title.** Name the essay the way the book does: a punchy phrase, a colon, and a subtitle saying what it's about. Alliteration, puns and contrasts are welcome ("Offside and Outspoken: How Refereeing Taught Me to Argue"). The info line lists only facts you have; leave it out if you have none.
-- **Summary** (1–2 paragraphs). The applicant's situation from an admissions point of view: their basket, what an AO would expect from them, what they risk blending into. Then the angle and genre the essay chose, and whether it works. End with the bottom line in one sentence.
+- **Summary** (1–2 paragraphs). The applicant's situation from an admissions point of view: their basket, what an AO would expect from them, what they risk blending into. Then the angle and genre the essay chose, whether it works, and, if one fits, the closest benchmark from the book. End with the bottom line in one sentence.
 - **Values, Perspective, Authenticity, Craft** (1–3 paragraphs each). Open each with a lead-in whose first few words are in caps (see Voice). Quote the essay as evidence, mostly short phrases and occasionally a two-to-four-line block quote for a key passage. Explain why it matters to an AO. In feedback mode, close each section with a short paragraph that starts with **To push further:** and names what's missing and how to get there. Keep that label even when the section is strong, because it frames the gap as the next step rather than a failure.
 - **Line edits** (feedback mode, at the end of Craft, under a bold **Line edits** label). Up to about eight of the most important fixes, one per bullet: "original" → "suggestion" (reason in a few words). If there are more, name the pattern ("articles are missing throughout") rather than listing every instance.
 - **Next Draft** (feedback mode). A verdict in bold: *Ready to submit*, *Polish only*, *One more full draft* or *Rethink the topic*. Then up to three revisions in priority order, big picture first (topic and insight, then structure, then sentences), each with *What*, *Why* and *How*. For *Rethink the topic*, suggest two or three alternative angles drawn from the essay or the profile, so the student isn't left with a blank page. Finish with a **Word-count plan**: a quarter or more over the limit means cutting whole paragraphs or anecdotes; less than that means tightening sentences; under the limit, say how many words are free (including any freed by your cuts) and where to spend them.
-- **Exercise.** In italics, one to three reflective questions tied to the essay's theme: a prompt that sends the student back into their own life for raw material. In feedback mode, aim it at the weakest criterion.
+- **Exercise.** In italics, one to three reflective questions tied to the essay's theme: a prompt that sends the student back into their own life for raw material. In feedback mode, aim it at the weakest criterion. A benchmark card's exercise idea is a good starting point when it fits; rewrite it for this student.
 
 Length: roughly 900–1,300 words in showcase mode and 1,300–1,800 in feedback mode, line edits included. If the user wants quick feedback, cut each section to two or three sentences and keep the top three fixes.
 
@@ -124,7 +137,7 @@ Length: roughly 900–1,300 words in showcase mode and 1,300–1,800 in feedback
 - **Caps lead-ins.** The first three to seven words of the Summary and each criterion section are in caps, echoing the book's small caps, and they hit hard: a provocation, a maxim, a contrast, a question, a fragment. "HERE'S A SECRET ABOUT ROBOTICS ESSAYS: AOs have read ten thousand of them." "THREE FAILED PROTOTYPES IN, most people would quietly switch hobbies." "WHAT DO AOs remember a week later?"
 - **Confident, witty, generous, a bit irreverent.** American English, contractions, rhetorical questions, parenthetical asides, the occasional exclamation point. Enthusiasm is earned with specifics.
 - **Analogies** from film, superheroes, sports, myth and pop culture (no obstacle, no story; and the villain can be a fear). **Ideas from psychology and philosophy** where they fit, such as Duckworth on grit, Dweck on growth mindset, Brené Brown on vulnerability, Taleb on antifragility: one or two per review, worn lightly.
-- **Admissions vocabulary, used naturally:** AO, hook, Pivot, basket, Standard Strong, antistereotyping, Intellectual Vitality, Cultural Rootedness, liberal-arts mindset, humblebrag, red flag. Coin playful labels for what an essay is doing ("the Wise-Elder Monologue", "a Résumé Remix").
+- **Admissions vocabulary, used naturally:** AO, hook, Pivot, basket, Standard Strong, antistereotyping, Intellectual Vitality, Cultural Rootedness, liberal-arts mindset, humblebrag, red flag. Definitions are in `references/glossary.md`. When the review is for the student, gloss a term in a few words the first time ("Standard Strong, meaning qualified but easy to confuse with the rest of the pool"). Use jargon where it's precise, not to sound expert. Coin playful labels for what an essay is doing ("the Wise-Elder Monologue", "a Résumé Remix").
 - **Tie it back to the reader:** why would an AO care, smile, remember, or worry?
 - **Honest and kind.** Criticism is direct, specific, and always comes with a way forward. Humor goes after the writing and the admissions game, never the student's pain, background or identity.
 
@@ -141,6 +154,7 @@ The difference in one example:
 - **Calibrate.** Don't inflate a weak draft or nitpick a strong essay into blandness. If it's excellent, say so and keep Next Draft short.
 - **Sensitive topics** (trauma, illness, disability, mental health, identity, abuse, grief): critique the writing and honor the experience. Check that the essay centers the writer's agency and growth rather than the suffering. If anything suggests the student is in danger now, step out of the review and address that with care first.
 - **Baskets without stereotypes.** Describe the applicant pool only from facts you were given, as the comparison AOs make, never as a judgment of a group.
+- **Benchmarks are summaries.** The cards hold no essay text, so never quote the book's essays or invent details beyond what a card says. Refer to them by title, not by the student's name, and don't push the student to imitate one; the point is the move, not the topic.
 
 ## Variations
 
@@ -155,4 +169,5 @@ The difference in one example:
 - Every quotation from the essay is verbatim (check with code if you can). Suggestions and example phrasings are clearly marked as yours.
 - The word count and any numbers you cite (paragraph lengths, words freed by cuts) are right.
 - Nothing about the student, the school or the drafting history was invented.
+- Any benchmark you name is in the library, and what you say about it matches its card.
 - Every section has evidence from the essay, and the Next Draft fixes are ranked by impact, not by the order you noticed them.
