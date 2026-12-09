@@ -19,7 +19,7 @@ Reviews are benchmarked against the book's 25 admitted essays: the skill finds t
 
 The skill reviews; it doesn't ghostwrite. It offers at most a phrase as an example, so the essay stays in the student's own voice.
 
-See [`examples/sample-review-komuz.md`](examples/sample-review-komuz.md) for a full test run on a fictional draft.
+For real examples of this review style, read the commentary that follows each of the 25 essays in *The Ivy League Playbook*; [`benchmark-essays.md`](essay-review/references/benchmark-essays.md) gives a short card on each one.
 
 ## Repository layout
 
@@ -28,7 +28,6 @@ essay-review/SKILL.md                         the skill
 essay-review/references/benchmark-essays.md   cards on the book's 25 admitted essays
 essay-review/references/glossary.md           admissions and writing terms
 essay-review.zip                              the whole skill, packaged for upload to Claude
-examples/sample-review-komuz.md               a fictional draft and the review the skill wrote
 ```
 
 ## Install
@@ -57,4 +56,4 @@ The review framework (Values, Perspective, Authenticity, Craft) and format are a
 
 ## Кратко по-русски
 
-Скилл для Claude, который пишет ревью эссе для поступления в американские вузы по четырём критериям (Values, Perspective, Authenticity, Craft) в формате разборов из книги *The Ivy League Playbook*. Черновикам он даёт честную критику, правки по грамматике и план следующего драфта, а для поступивших эссе пишет разбор «как в книге». Каждое ревью сравнивается с одним-двумя самыми похожими эссе из 25 поступивших в книге (короткие карточки своими словами, без текста эссе), а термины берутся из глоссария. Установка: скачай `essay-review.zip` и загрузи его в Claude через **Customize > Skills** → **+** → **Create skill** → **Upload a skill**. Пример ревью лежит в папке `examples`.
+Скилл для Claude, который пишет ревью эссе для поступления в американские вузы по четырём критериям (Values, Perspective, Authenticity, Craft) в формате разборов из книги *The Ivy League Playbook*. Черновикам он даёт честную критику, правки по грамматике и план следующего драфта, а для поступивших эссе пишет разбор «как в книге». Каждое ревью сравнивается с одним-двумя самыми похожими эссе из 25 поступивших в книге (короткие карточки своими словами, без текста эссе), а термины берутся из глоссария. Установка: скачай `essay-review.zip` и загрузи его в Claude через **Customize > Skills** → **+** → **Create skill** → **Upload a skill**. Примеры такого разбора есть в самой книге, после каждого из 25 эссе.
