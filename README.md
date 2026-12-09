@@ -19,15 +19,14 @@ Reviews are benchmarked against the book's 25 admitted essays: the skill finds t
 
 The skill reviews; it doesn't ghostwrite. It offers at most a phrase as an example, so the essay stays in the student's own voice.
 
-For real examples of this review style, read the commentary that follows each of the 25 essays in *The Ivy League Playbook*; [`benchmark-essays.md`](essay-review/references/benchmark-essays.md) gives a short card on each one.
+For real examples of this review style, read the commentary that follows each of the 25 essays in *The Ivy League Playbook*; Appendix A of [`SKILL.md`](essay-review/SKILL.md) gives a short card on each one.
 
 ## Repository layout
 
 ```
-essay-review/SKILL.md                         the skill
-essay-review/references/benchmark-essays.md   cards on the book's 25 admitted essays
-essay-review/references/glossary.md           admissions and writing terms
-essay-review.zip                              the whole skill, packaged for upload to Claude
+essay-review/SKILL.md   the skill, with cards on the book's 25 admitted essays (Appendix A)
+                        and a glossary of admissions terms (Appendix B)
+essay-review.zip        the same skill, packaged for upload to Claude
 ```
 
 ## Install
@@ -36,7 +35,7 @@ essay-review.zip                              the whole skill, packaged for uplo
 
 **Claude Code:** copy the `essay-review` folder into `~/.claude/skills/` (all your projects) or into `.claude/skills/` inside a project, so the file sits at `~/.claude/skills/essay-review/SKILL.md`.
 
-After editing any file in `essay-review/`, rebuild the zip from the repository root, so the folder stays at the top level of the archive:
+After editing `SKILL.md`, rebuild the zip from the repository root, so the folder stays at the top level of the archive:
 
 ```bash
 rm -f essay-review.zip && zip -r essay-review.zip essay-review
