@@ -2,6 +2,26 @@
 
 A [Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude) that reviews college application essays (Common App personal statements, supplements, "why us" essays) on four criteria, **Values, Perspective, Authenticity and Craft**, in the format and voice of the essay commentaries in *The Ivy League Playbook* (Athena Education, Penguin Random House India, 2024).
 
+## Install
+
+### Claude (web, desktop, mobile)
+
+1. Download **[essay-review.zip](https://github.com/Nurelthechanger/essay-review-skill/raw/main/essay-review.zip)**. Or download just **[SKILL.md](https://github.com/Nurelthechanger/essay-review-skill/raw/main/SKILL.md)**: Claude accepts either one.
+2. In Claude, open **Customize > Skills**, click **+**, choose **Create skill**, then **Upload a skill**, and pick the file you downloaded.
+
+Don't upload the archive from GitHub's green **Code > Download ZIP** button: it wraps everything in an extra folder and adds files that aren't part of the skill. Use one of the two links above.
+
+Skills need a plan and settings that allow them; see [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+### Claude Code
+
+Either install the repository as a plugin (it has a `.claude-plugin/plugin.json` manifest and a `SKILL.md` at its root), or copy the skill by hand:
+
+```bash
+mkdir -p ~/.claude/skills/essay-review
+curl -L https://github.com/Nurelthechanger/essay-review-skill/raw/main/SKILL.md -o ~/.claude/skills/essay-review/SKILL.md
+```
+
 ## What a review looks like
 
 1. **Title** in the book's style, plus an info line (name, city, target school, prompt, draft, word count)
@@ -19,27 +39,7 @@ Reviews are benchmarked against the book's 25 admitted essays: the skill finds t
 
 The skill reviews; it doesn't ghostwrite. It offers at most a phrase as an example, so the essay stays in the student's own voice.
 
-For real examples of this review style, read the commentary that follows each of the 25 essays in *The Ivy League Playbook*; Appendix A of [`SKILL.md`](essay-review/SKILL.md) gives a short card on each one.
-
-## Repository layout
-
-```
-essay-review/SKILL.md   the skill, with cards on the book's 25 admitted essays (Appendix A)
-                        and a glossary of admissions terms (Appendix B)
-essay-review.zip        the same skill, packaged for upload to Claude
-```
-
-## Install
-
-**Claude apps:** download `essay-review.zip`, go to **Customize > Skills**, click **+**, choose **Create skill**, then **Upload a skill**. Details and plan requirements: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
-
-**Claude Code:** copy the `essay-review` folder into `~/.claude/skills/` (all your projects) or into `.claude/skills/` inside a project, so the file sits at `~/.claude/skills/essay-review/SKILL.md`.
-
-After editing `SKILL.md`, rebuild the zip from the repository root, so the folder stays at the top level of the archive:
-
-```bash
-rm -f essay-review.zip && zip -r essay-review.zip essay-review
-```
+For real examples of this review style, read the commentary that follows each of the 25 essays in *The Ivy League Playbook*; Appendix A of [`SKILL.md`](SKILL.md) gives a short card on each one.
 
 ## Usage
 
@@ -49,10 +49,27 @@ Paste the essay with whatever context you have, for example:
 
 Reviews are in English by default; ask for another language ("на русском") to switch. The defaults (language, mode, who "we" is) live in the **Settings** section at the top of `SKILL.md`.
 
+## Repository layout
+
+```
+SKILL.md                     the skill, with cards on the book's 25 admitted essays (Appendix A)
+                             and a glossary of admissions terms (Appendix B)
+essay-review.zip             the same SKILL.md, zipped, for upload to Claude
+.claude-plugin/plugin.json   plugin manifest for Claude Code
+```
+
+After editing `SKILL.md`, rebuild the zip so `SKILL.md` stays at its top level:
+
+```bash
+rm -f essay-review.zip && zip essay-review.zip SKILL.md
+```
+
 ## Credits
 
 The review framework (Values, Perspective, Authenticity, Craft) and format are adapted from *The Ivy League Playbook* (Athena Education, Penguin Random House India, 2024). The skill describes the approach in original wording and contains no text from the book: the benchmark cards are short summaries of the book's 25 essays, without essay text or student names, and the glossary defines its terms in our own words. To read the essays themselves, get the book. This project is not affiliated with Athena Education or Penguin Random House.
 
 ## Кратко по-русски
 
-Скилл для Claude, который пишет ревью эссе для поступления в американские вузы по четырём критериям (Values, Perspective, Authenticity, Craft) в формате разборов из книги *The Ivy League Playbook*. Черновикам он даёт честную критику, правки по грамматике и план следующего драфта, а для поступивших эссе пишет разбор «как в книге». Каждое ревью сравнивается с одним-двумя самыми похожими эссе из 25 поступивших в книге (короткие карточки своими словами, без текста эссе), а термины берутся из глоссария. Установка: скачай `essay-review.zip` и загрузи его в Claude через **Customize > Skills** → **+** → **Create skill** → **Upload a skill**. Примеры такого разбора есть в самой книге, после каждого из 25 эссе.
+Скилл для Claude, который пишет ревью эссе для поступления в американские вузы по четырём критериям (Values, Perspective, Authenticity, Craft) в формате разборов из книги *The Ivy League Playbook*. Черновикам он даёт честную критику, правки по грамматике и план следующего драфта, а для поступивших эссе пишет разбор «как в книге». Каждое ревью сравнивается с одним-двумя самыми похожими эссе из 25 поступивших в книге (короткие карточки своими словами, без текста эссе), а термины берутся из глоссария.
+
+**Установка:** скачай [essay-review.zip](https://github.com/Nurelthechanger/essay-review-skill/raw/main/essay-review.zip) или только [SKILL.md](https://github.com/Nurelthechanger/essay-review-skill/raw/main/SKILL.md), затем в Claude открой **Customize > Skills** → **+** → **Create skill** → **Upload a skill** и выбери скачанный файл. Не загружай архив, который скачивается зелёной кнопкой **Code > Download ZIP**: в нём лишняя папка и лишние файлы, и Claude его не примет.

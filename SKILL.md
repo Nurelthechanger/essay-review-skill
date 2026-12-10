@@ -1,6 +1,6 @@
 ---
 name: "essay-review"
-description: "Reviews college application essays (Common App, supplements, why-us) on Values, Perspective, Authenticity and Craft, in the style of The Ivy League Playbook, benchmarked against its 25 admitted essays. Use whenever someone shares an admissions essay or draft for a review, feedback or analysis, including Russian requests like \"ревью эссе\"."
+description: "Reviews college application essays on Values, Perspective, Authenticity and Craft in the style of The Ivy League Playbook. Use for any essay review, feedback or critique, incl. \"ревью эссе\"."
 ---
 
 # Essay Review (VPAC)
