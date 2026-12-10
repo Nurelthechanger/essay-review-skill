@@ -6,7 +6,7 @@ A [Claude skill](https://support.claude.com/en/articles/12512180-use-skills-in-c
 
 ### Claude (web, desktop, mobile)
 
-1. Download **[essay-review.zip](https://github.com/Nurelthechanger/essay-review-skill/raw/main/essay-review.zip)**. Or download just **[SKILL.md](https://github.com/Nurelthechanger/essay-review-skill/raw/main/SKILL.md)**: Claude accepts either one.
+1. Download **[essay-review.zip](https://github.com/Nurelthechanger/essay-review-skill/raw/main/essay-review.zip)**. Use this archive rather than `SKILL.md` alone: the skill also needs the two files in `references/`, which are inside the zip.
 2. In Claude, open **Customize > Skills**, click **+**, choose **Create skill**, then **Upload a skill**, and pick the file you downloaded.
 
 Don't upload the archive from GitHub's green **Code > Download ZIP** button: it wraps everything in an extra folder and adds files that aren't part of the skill. Use one of the two links above.
@@ -18,8 +18,8 @@ Skills need a plan and settings that allow them; see [Use skills in Claude](http
 Either install the repository as a plugin (it has a `.claude-plugin/plugin.json` manifest and a `SKILL.md` at its root), or copy the skill by hand:
 
 ```bash
-mkdir -p ~/.claude/skills/essay-review
-curl -L https://github.com/Nurelthechanger/essay-review-skill/raw/main/SKILL.md -o ~/.claude/skills/essay-review/SKILL.md
+mkdir -p ~/.claude/skills/essay-review && cd ~/.claude/skills/essay-review
+curl -L https://github.com/Nurelthechanger/essay-review-skill/raw/main/essay-review.zip -o skill.zip && unzip -o skill.zip && rm skill.zip
 ```
 
 ## What a review looks like
@@ -39,7 +39,7 @@ Reviews are benchmarked against the book's 25 admitted essays: the skill finds t
 
 The skill reviews; it doesn't ghostwrite. It offers at most a phrase as an example, so the essay stays in the student's own voice.
 
-For real examples of this review style, read the commentary that follows each of the 25 essays in *The Ivy League Playbook*; Appendix A of [`SKILL.md`](SKILL.md) gives a short card on each one.
+For real examples of this review style, read the commentary that follows each of the 25 essays in *The Ivy League Playbook*; [`references/benchmark-essays.md`](references/benchmark-essays.md) gives a short card on each one.
 
 ## Usage
 
@@ -52,16 +52,17 @@ Reviews are in English by default; ask for another language ("на русско�
 ## Repository layout
 
 ```
-SKILL.md                     the skill, with cards on the book's 25 admitted essays (Appendix A)
-                             and a glossary of admissions terms (Appendix B)
-essay-review.zip             the same SKILL.md, zipped, for upload to Claude
+SKILL.md                         the skill's instructions
+references/benchmark-essays.md   cards on the book's 25 admitted essays
+references/glossary.md           admissions and writing terms
+essay-review.zip                 all three files, zipped, for upload to Claude
 .claude-plugin/plugin.json   plugin manifest for Claude Code
 ```
 
-After editing `SKILL.md`, rebuild the zip so `SKILL.md` stays at its top level:
+After editing the skill, rebuild the zip so `SKILL.md` stays at its top level:
 
 ```bash
-rm -f essay-review.zip && zip essay-review.zip SKILL.md
+rm -f essay-review.zip && zip -r essay-review.zip SKILL.md references
 ```
 
 ## Credits
@@ -72,4 +73,4 @@ The review framework (Values, Perspective, Authenticity, Craft) and format are a
 
 Скилл для Claude, который пишет ревью эссе для поступления в американские вузы по четырём критериям (Values, Perspective, Authenticity, Craft) в формате разборов из книги *The Ivy League Playbook*. Черновикам он даёт честную критику, правки по грамматике и план следующего драфта, а для поступивших эссе пишет разбор «как в книге». Каждое ревью сравнивается с одним-двумя самыми похожими эссе из 25 поступивших в книге (короткие карточки своими словами, без текста эссе), а термины берутся из глоссария.
 
-**Установка:** скачай [essay-review.zip](https://github.com/Nurelthechanger/essay-review-skill/raw/main/essay-review.zip) или только [SKILL.md](https://github.com/Nurelthechanger/essay-review-skill/raw/main/SKILL.md), затем в Claude открой **Customize > Skills** → **+** → **Create skill** → **Upload a skill** и выбери скачанный файл. Не загружай архив, который скачивается зелёной кнопкой **Code > Download ZIP**: в нём лишняя папка и лишние файлы, и Claude его не примет.
+**Установка:** скачай [essay-review.zip](https://github.com/Nurelthechanger/essay-review-skill/raw/main/essay-review.zip) (именно архив: внутри, кроме SKILL.md, лежат карточки эссе и глоссарий), затем в Claude открой **Customize > Skills** → **+** → **Create skill** → **Upload a skill** и выбери скачанный файл. Не загружай архив, который скачивается зелёной кнопкой **Code > Download ZIP**: в нём лишняя папка и лишние файлы, и Claude его не примет.
